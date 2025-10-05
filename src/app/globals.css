@@ -11,6 +11,55 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
+@keyframes glow-rotate {
+  0% {
+    transform: rotate(0deg);
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #ff4444, 0 0 40px #ff8888;
+  }
+  50% {
+    transform: rotate(5deg);
+    text-shadow: 0 0 20px #ff2222, 0 0 40px #ff6666, 0 0 80px #ffaaaa;
+  }
+  100% {
+    transform: rotate(0deg);
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #ff4444, 0 0 40px #ff8888;
+  }
+}
+
+.animate-glow-rotate {
+  animation: glow-rotate 3s ease-in-out infinite;
+}
+@keyframes extreme-glow-rotate {
+  0% {
+    transform: rotate(0deg);
+    text-shadow: 
+      0 0 10px #ff0000,
+      0 0 20px #ff3333,
+      0 0 40px #ff6666,
+      0 0 80px #ff9999;
+  }
+  50% {
+    transform: rotate(180deg);
+    text-shadow: 
+      0 0 20px #ff2222,
+      0 0 40px #ff5555,
+      0 0 80px #ff8888,
+      0 0 160px #ffcccc;
+  }
+  100% {
+    transform: rotate(360deg);
+    text-shadow: 
+      0 0 10px #ff0000,
+      0 0 20px #ff3333,
+      0 0 40px #ff6666,
+      0 0 80px #ff9999;
+  }
+}
+
+.animate-extreme-glow-rotate {
+  animation: extreme-glow-rotate 120s linear infinite; /* 120s = 2 minutes */
+}
+
 
 @media (prefers-color-scheme: dark) {
   :root {
